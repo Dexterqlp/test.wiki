@@ -30,7 +30,7 @@
 
  **强调2**
 
-``C++
+````C++
 #include <iostream>
 #include <algorithm>
 
@@ -40,4 +40,4 @@ int main()
 {
   return 1;
 }
-``
+````
