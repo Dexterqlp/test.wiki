@@ -30,7 +30,9 @@
 
  **强调2**
 
-`int n=10000;`
+`C++
+int n = 10000;
+`
 
 ````C++
 #include <iostream>
