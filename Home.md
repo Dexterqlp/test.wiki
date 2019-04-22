@@ -29,3 +29,14 @@
  *强调1*
 
  **强调2**
+
+··C++
+#include <iostream>
+#include <algorithm>
+
+using namespace std;
+
+int main()
+{
+  return 1;
+}
