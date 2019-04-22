@@ -30,6 +30,8 @@
 
  **强调2**
 
+`int n=10000;`
+
 ````C++
 #include <iostream>
 #include <algorithm>
