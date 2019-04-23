@@ -3,6 +3,8 @@
 
 [跳转至百度页面](https://www.baidu.com)
 
+[视频网站](http://v.sigu.me/)
+
 ![风景](https://upload-images.jianshu.io/upload_images/703764-605e3cc2ecb664f6.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 >this is a show of the test
