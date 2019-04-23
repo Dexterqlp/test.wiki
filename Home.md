@@ -5,9 +5,25 @@
 
 [跳转至百度页面](https://www.baidu.com)
 
+>耐用网站
+
 [视频网站](http://v.sigu.me/)
 
-![封面](http://v.sigu.me/index.php)
+[小草ios](https://github.com/yuuwill/1024app-ios)
+
+[小草android](https://github.com/yuuwill/1024app-android)
+>工具网站
+
+[xml文件完整性验证](https://xmlvalidation.com/documentation.html)
+
+[graph analytics](https://people.csail.mit.edu/jshun/6886-s18/)
+
+[papers on graph anlytics](https://people.csail.mit.edu/jshun/graph.shtml)
+
+[parallel graph analytsis](http://www.cs.rpi.edu/~slotag/classes/FA16/index.html)
+
+[ligra](http://jshun.github.io/ligra/)
+
 
 >this is a show of the test
 * wind
