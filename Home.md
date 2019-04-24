@@ -24,6 +24,8 @@
 
 [ligra](http://jshun.github.io/ligra/)
 
+[data mining-Stanford](http://web.stanford.edu/class/cs246/index.html)
+
 
 >this is a show of the test
 * wind
